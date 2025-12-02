@@ -26,12 +26,12 @@ Calculator App is a web-based utility application built with HTML, CSS, and Java
 2. Click numbers and operators to perform calculations  
 3. Use the `C` button to clear input and start over  
 
-## Live Demo
+## Visit App
 
 Try the live app here:  
 [Calculator App Live Demo](https://calculatorapp-d2355.web.app/)
 
-## Social / Updates
+## Social media / Live demo
 
 Watch how the app works and get updates:  
 [TikTok Demo](https://www.tiktok.com/@comedianholland1/video/7578263594903555340)
